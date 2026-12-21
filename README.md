@@ -29,8 +29,8 @@ I write the plan, split the work across AI coding agents, and audit every change
 
 ## Before this
 
-- **Deloitte:** Business Technology Analyst.
-- **NIT Raipur:** B.Tech.
+- **Deloitte:** Business Technology Analyst, 2019.
+- **NIT Raipur:** B.Tech, 2019.
 
 ## My courses, at [doalfaaz.com](https://doalfaaz.com)
 
@@ -40,7 +40,9 @@ Two courses for the space between knowing and changing.
 - **The Psychology of Healing:** why the old reaction still wins after you've named the pattern. 6+ hours, with *My Real Notes*, a 79-page handwritten notes book.
 - **Talk to Tushar:** one private hour, one to one, on Google Meet.
 
-I taught Aham Brahmasmi live to 1,000+ students across five batches (2020 to 2023), and 81 in 100 finished it. I share the same work as Do Alfaaz: 245K followers on Instagram and close to a million on Facebook.
+I taught Aham Brahmasmi live to 1,000+ students across five batches (2020 to 2023), and 81 in 100 finished it. Both courses rest on six years of research and 500+ books, from van der Kolk, Maté and Jung to the Gita and the Upanishads.
+
+I also write poetry as Do Alfaaz: 245K followers on Instagram and close to a million on Facebook.
 
 ## Stack
 
