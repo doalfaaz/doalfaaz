@@ -8,7 +8,8 @@ I build multi-agent AI systems. I also teach psychology and Vedanta online.
 
 - **Engine:** a Rust daemon built from 45 crates. Event journal on SQLite (WAL) with content-addressed blobs, a versioned JSON Schema wire protocol over a Unix socket, and output capture that survives crashes and power loss.
 - **Agents:** adapters for Claude Code, Codex, OpenCode, Pi and ACP agents, plus an MCP bridge. Read-only auditor and scoped fixer roles. Live quota readings per account, with work sent to the account that has the most room left.
-- **Apps:** SwiftUI on macOS, and an iPhone companion that pairs over TLS with single-use device tokens.
+- **Squads:** one tap fills a crew by coding tool or by model. Strong models take the crucial pieces, fast or free ones take bounded slices.
+- **Apps:** SwiftUI on macOS, and an iPhone companion that pairs over TLS with single-use device tokens and can approve or deny requests on your local network.
 - **Security:** capability tokens scoped to role, run and task. A sandboxed home for every run. No telemetry.
 - **Pace:** 2,300+ commits since late November 2026, with thousands of automated tests across Rust and Swift.
 
@@ -40,7 +41,7 @@ Two courses for the space between knowing and changing.
 - **The Psychology of Healing:** why the old reaction still wins after you've named the pattern. 6+ hours, with *My Real Notes*, a 79-page handwritten notes book.
 - **Talk to Tushar:** one private hour, one to one, on Google Meet.
 
-I taught Aham Brahmasmi live to 1,000+ students across five batches (2020 to 2023), and 81 in 100 finished it. Both courses rest on six years of research and 500+ books, from van der Kolk, Maté and Jung to the Gita and the Upanishads.
+I taught Aham Brahmasmi live to 1,000+ students across five batches (2020 to 2023); the first batch of 50 seats sold out in about an hour. Both courses rest on six years of research and 500+ books, from van der Kolk, Maté and Jung to the Gita and the Upanishads.
 
 I also write poetry as Do Alfaaz: 245K followers on Instagram and close to a million on Facebook.
 
